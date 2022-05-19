@@ -1,4 +1,3 @@
-# Set up in a Compute Canada VM
 All commands should be executed from the user's top level directory.
 
 ### Update the package manager 
