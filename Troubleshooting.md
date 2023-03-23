@@ -8,7 +8,7 @@ One error that I struggled with resolving was that after updating a docker image
 
 Turns out, when a Snakemake job is deployed on Kubernetes, the Kubernetes pod that is created uses older docker image if the image of the identical tag as already been downloaded. 
 
-This happens when a docker image with a tag other than "latest" is used. **If the "latest" is used, Kubernetes will pull the docker image every time a pod is created, but if another tag is used, a previously downloaded image could be used.** ([feference](https://stackoverflow.com/questions/33112789/how-do-i-force-kubernetes-to-re-pull-an-image)).
+This happens when a docker image with a tag other than "latest" is used. **If the "latest" is used, Kubernetes will pull the docker image every time a pod is created, but if another tag is used, a previously downloaded image could be used.** ([reference](https://stackoverflow.com/questions/33112789/how-do-i-force-kubernetes-to-re-pull-an-image)).
 
 Kubernetes has a garbage collection program that removes unused docker images depending on the size and the date it was downloaded ([reference](https://stackoverflow.com/questions/60934272/kubernetes-cant-delete-docker-images-from-other-nodes)), but I couldn't find any way to force remove the docker images so that the cluster would pull the latest one.
 
