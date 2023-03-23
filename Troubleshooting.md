@@ -17,6 +17,8 @@ To get around this, there are two options:
 2. Create a new image with new tag every time the image gets updated.
 
 For now, we have two separate repositories that contains a docker image for the cluster to use: [orcestra-snakemake-legacy](https://hub.docker.com/repository/docker/minorunakano/orcestra-snakemake-legacy) and [orcestra-snakemake](https://hub.docker.com/repository/docker/minorunakano/orcestra-snakemake). The "latest" image of each repository can be used to run a Snakemake pipeline depending on the pipeline type.
+
 **orcestra-snakemake-legacy** contains a docker image with all the libraries needed to process PSets, ToxicoSets, Radioset and XevaSet (XevaSet is currently not working) that were previously on Pachyderm. The R version is 4.1.3, and the Bioconductor packages are all on version 3.14.
+
 **orcestra-snakemake** image is intended to be used for the pipelines moving forward with the latest R version and Bioconductor packages (new PharmacoGx).
 
